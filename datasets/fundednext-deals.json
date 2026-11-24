@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13460,
+    "title": "Buy One Stellar, Get One Free",
+    "offer_type": "coupon",
+    "discount_value": "BOGO",
+    "scope": [
+      "All Stellar Plans"
+    ],
+    "date_published": "2026-11-23",
+    "date_exp": "Limited time",
+    "event": "Black Friday",
+    "last_verified": "2026-11-23",
+    "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/",
+    "prop_firm": "FundedNext",
+    "prop_firm_slug": "fundednext",
+    "standing_code": "PFDC",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/fundednext",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext/"
+  },
+  {
     "deal_id": 13081,
     "title": "Flat 30% off all Stellar Instant accounts in November",
     "offer_type": "coupon",
