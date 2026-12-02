@@ -1,6 +1,6 @@
 # FundedNext Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, which can be applied on the checkout page anytime. The newest is "Buy One Stellar, Get One Free".
+As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, which can be applied on the checkout page anytime. The newest is "Up to 41% Off Stellar Challenge Accounts".
 
 - Code: PFDC
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
@@ -13,15 +13,14 @@ As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundedNext API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundedNext deal: Buy One Stellar, Get One Free
+## Latest FundedNext deal: Up to 41% Off Stellar Challenge Accounts
 
-- Published: 2026-11-23
+- Published: 2026-12-01
 - Offer ends: Limited time
-- Offer: BOGO
-- Event: Black Friday
-- Scope: All Stellar Plans
+- Offer: 41% off
+- Scope: Stellar Challenge Accounts, Stellar 2-Step 6K, Stellar 1-Step 6K, Stellar Lite 5K
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/)
+- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/)
 
 ## FundedNext Discount Code & Deals History FAQ
 
@@ -35,18 +34,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundedNext deal?**
 
-**Buy One Stellar, Get One Free** — published 2026-11-23. Offer ends: Limited time. The offer is BOGO.
+**Up to 41% Off Stellar Challenge Accounts** — published 2026-12-01. Offer ends: Limited time. The offer is 41% off.
 
 ---
 
 ## FundedNext Deals History
 
-Total deals tracked: **35**
+Total deals tracked: **36**
 
-### 2026 (23 deals)
+### 2026 (24 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-01 | FundedNext: Up to 41% Off Stellar Challenge Accounts | 41% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/) |
 | 2026-11-23 | FundedNext: Buy One Stellar, Get One Free | BOGO | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/) |
 | 2026-11-01 | FundedNext: Flat 30% off all Stellar Instant accounts in November | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-november-30-off-stellar-instant-accounts/) |
 | 2026-11-01 | FundedNext: Up to 41% off selected Stellar Challenge accounts | 41% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-november-41-off-stellar-challenge-accounts/) |
