@@ -1,11 +1,11 @@
 # FundedNext Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, which can be applied on the checkout page anytime. The newest is "Up to 41% Off Stellar Challenge Accounts".
+As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, which can be applied on the checkout page anytime. The newest is "Stellar Instant Plans at a Flat 40% Off".
 
 - Code: PFDC
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-01
+- Last deal published: 2026-12-05
 - Trustpilot: [4.5/5 (85593 reviews)](https://www.trustpilot.com/review/fundednext.com)
 - GitHub repository: [FundedNext Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundednext-deals)
 - Activate: [Activate FundedNext Discount Code](https://propfirmdiscount.com/go/fundednext)
@@ -13,14 +13,14 @@ As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundedNext API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundedNext deal: Up to 41% Off Stellar Challenge Accounts
+## Latest FundedNext deal: Stellar Instant Plans at a Flat 40% Off
 
-- Published: 2026-12-01
+- Published: 2026-12-05
 - Offer ends: Limited time
-- Offer: 41% off
-- Scope: Stellar Challenge Accounts, Stellar 2-Step 6K, Stellar 1-Step 6K, Stellar Lite 5K
+- Offer: 40% off
+- Scope: Stellar Instant Plans (2K, 5K, 10K And 20K)
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/)
+- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/)
 
 ## FundedNext Discount Code & Deals History FAQ
 
@@ -34,18 +34,20 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundedNext deal?**
 
-**Up to 41% Off Stellar Challenge Accounts** — published 2026-12-01. Offer ends: Limited time. The offer is 41% off.
+**Stellar Instant Plans at a Flat 40% Off** — published 2026-12-05. Offer ends: Limited time. The offer is 40% off.
 
 ---
 
 ## FundedNext Deals History
 
-Total deals tracked: **36**
+Total deals tracked: **38**
 
-### 2026 (24 deals)
+### 2026 (26 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-05 | FundedNext: Stellar Instant Plans at a Flat 40% Off | 40% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/) |
+| 2026-12-05 | FundedNext: Stellar Challenge Accounts at Up to 41% Off | 41% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/) |
 | 2026-12-01 | FundedNext: Up to 41% Off Stellar Challenge Accounts | 41% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/) |
 | 2026-11-23 | FundedNext: Buy One Stellar, Get One Free | BOGO | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/) |
 | 2026-11-01 | FundedNext: Flat 30% off all Stellar Instant accounts in November | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-november-30-off-stellar-instant-accounts/) |
