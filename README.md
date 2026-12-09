@@ -49,7 +49,7 @@ Total deals tracked: **38**
 | 2026-12-05 | FundedNext: Stellar Instant Plans at a Flat 40% Off | 40% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/) |
 | 2026-12-05 | FundedNext: Stellar Challenge Accounts at Up to 41% Off | 41% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/) |
 | 2026-12-01 | FundedNext: Up to 41% Off Stellar Challenge Accounts | 41% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/) |
-| 2026-11-23 | FundedNext: Buy One Stellar, Get One Free | BOGO | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/) |
+| 2026-11-23 | FundedNext: Buy One Stellar, Get One Free | BOGO | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-black-friday-buy-one-get-one-free/) |
 | 2026-11-01 | FundedNext: Flat 30% off all Stellar Instant accounts in November | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-november-30-off-stellar-instant-accounts/) |
 | 2026-11-01 | FundedNext: Up to 41% off selected Stellar Challenge accounts | 41% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-november-41-off-stellar-challenge-accounts/) |
 | 2026-10-27 | FundedNext: Halloween 20% off Stellar entry fees from $29.99 | 41% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-halloween-20-off-stellar-accounts-29-99/) |
