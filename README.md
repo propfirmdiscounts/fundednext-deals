@@ -1,9 +1,9 @@
 # FundedNext Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, which can be applied on the checkout page anytime. The newest is "Stellar Instant Plans at a Flat 40% Off".
+As of December 2026, the verified FundedNext discount code is PFDC — 10% OFF, which can be applied on the checkout page anytime. The newest is "Stellar Instant Plans at a Flat 40% Off".
 
 - Code: PFDC
-- Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-05
 - Trustpilot: [4.5/5 (86705 reviews)](https://www.trustpilot.com/review/fundednext.com)
@@ -26,7 +26,7 @@ As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, 
 
 **What is the FundedNext discount code?**
 
-PFDC. It is verified by PropFirmDiscount.com and takes 20% off FundedNext challenges and accounts.
+PFDC. It is verified by PropFirmDiscount.com and takes 10% off FundedNext challenges and accounts.
 
 **Does the FundedNext discount code expire?**
 
