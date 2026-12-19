@@ -1,13 +1,13 @@
 # FundedNext Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundedNext discount code is PFDC — 10% OFF, which can be applied on the checkout page anytime. The newest is "Stellar Instant Plans at a Flat 40% Off".
+As of December 2026, the verified FundedNext discount code is PFDC — 7% OFF, which can be applied on the checkout page anytime. The newest is "Stellar Instant Plans at a Flat 40% Off".
 
 > Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
 >
 > — FundedNext, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundednext.com)
 
 - Code: PFDC
-- Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 7% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-05
 - Trustpilot: [4.5/5 (86705 reviews)](https://www.trustpilot.com/review/fundednext.com)
@@ -30,7 +30,7 @@ As of December 2026, the verified FundedNext discount code is PFDC — 10% OFF, 
 
 **What is the FundedNext discount code?**
 
-PFDC. It is verified by PropFirmDiscount.com and takes 10% off FundedNext challenges and accounts.
+PFDC. It is verified by PropFirmDiscount.com and takes 7% off FundedNext challenges and accounts.
 
 **Does the FundedNext discount code expire?**
 
