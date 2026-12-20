@@ -1,6 +1,6 @@
 # FundedNext Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundedNext discount code is PFDC — 7% OFF, which can be applied on the checkout page anytime. The newest is "Stellar Instant Plans at a Flat 40% Off".
+As of December 2026, the verified FundedNext discount code is PFDC — 7% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Miracle 1: 15% Off All Plans".
 
 > Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified FundedNext discount code is PFDC — 7% OFF, w
 - Code: PFDC
 - Discount: 7% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-05
+- Last deal published: 2026-12-19
 - Trustpilot: [4.5/5 (86705 reviews)](https://www.trustpilot.com/review/fundednext.com)
 - GitHub repository: [FundedNext Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundednext-deals)
 - Activate: [Activate FundedNext Discount Code](https://propfirmdiscount.com/go/fundednext)
@@ -17,14 +17,15 @@ As of December 2026, the verified FundedNext discount code is PFDC — 7% OFF, w
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundedNext API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundedNext deal: Stellar Instant Plans at a Flat 40% Off
+## Latest FundedNext deal: Christmas Miracle 1: 15% Off All Plans
 
-- Published: 2026-12-05
-- Offer ends: Ended
-- Offer: 40% off
-- Scope: Stellar Instant Plans (2K, 5K, 10K And 20K)
+- Published: 2026-12-19
+- Offer ends: 2026-12-20
+- Offer: 15% off
+- Event: Christmas
+- Scope: All Plans, Christmas 7 Miracles, Miracle 1, Usa Included
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/)
+- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/)
 
 ## FundedNext Discount Code & Deals History FAQ
 
@@ -38,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundedNext deal?**
 
-**Stellar Instant Plans at a Flat 40% Off** — published 2026-12-05. Offer ends: Ended. The offer is 40% off.
+**Christmas Miracle 1: 15% Off All Plans** — published 2026-12-19. Offer ends: 2026-12-20. The offer is 15% off.
 
 ---
 
 ## FundedNext Deals History
 
-Total deals tracked: **38**
+Total deals tracked: **39**
 
-### 2026 (26 deals)
+### 2026 (27 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-19 | FundedNext: Christmas Miracle 1: 15% Off All Plans | 15% off | 2026-12-20 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/) |
 | 2026-12-05 | FundedNext: Stellar Instant Plans at a Flat 40% Off | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/) |
 | 2026-12-05 | FundedNext: Stellar Challenge Accounts at Up to 41% Off | 41% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/) |
 | 2026-12-01 | FundedNext: Up to 41% Off Stellar Challenge Accounts | 41% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-up-to-41-off-stellar-challenges/) |
