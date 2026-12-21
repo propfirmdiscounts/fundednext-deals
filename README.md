@@ -1,16 +1,16 @@
 # FundedNext Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundedNext discount code is PFDC — 7% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Miracle 2: 15% Off Challenge".
+As of December 2026, the verified FundedNext discount code is PFDC — 15% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Miracle 2: 15% Off Challenge".
 
 > Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
 >
 > — FundedNext, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundednext.com)
 
 - Code: PFDC
-- Discount: 7% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-20
-- Trustpilot: [4.5/5 (86705 reviews)](https://www.trustpilot.com/review/fundednext.com)
+- Last deal published: 2026-12-21
+- Trustpilot: [4.5/5 (87001 reviews)](https://www.trustpilot.com/review/fundednext.com)
 - GitHub repository: [FundedNext Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundednext-deals)
 - Activate: [Activate FundedNext Discount Code](https://propfirmdiscount.com/go/fundednext)
 - Firm page: [FundedNext Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/fundednext/)
@@ -19,7 +19,7 @@ As of December 2026, the verified FundedNext discount code is PFDC — 7% OFF, w
 
 ## Latest FundedNext deal: Christmas Miracle 2: 15% Off Challenge
 
-- Published: 2026-12-20
+- Published: 2026-12-19
 - Offer ends: 2026-12-21
 - Offer: 15% off
 - Event: Christmas
@@ -31,7 +31,7 @@ As of December 2026, the verified FundedNext discount code is PFDC — 7% OFF, w
 
 **What is the FundedNext discount code?**
 
-PFDC. It is verified by PropFirmDiscount.com and takes 7% off FundedNext challenges and accounts.
+PFDC. It is verified by PropFirmDiscount.com and takes 15% off FundedNext challenges and accounts.
 
 **Does the FundedNext discount code expire?**
 
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundedNext deal?**
 
-**Christmas Miracle 2: 15% Off Challenge** — published 2026-12-20. Offer ends: 2026-12-21. The offer is 15% off.
+**Christmas Miracle 2: 15% Off Challenge** — published 2026-12-19. Offer ends: 2026-12-21. The offer is 15% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **40**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-20 | FundedNext: Christmas Miracle 2: 15% Off Challenge | 15% off | 2026-12-21 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) |
+| 2026-12-19 | FundedNext: Christmas Miracle 2: 15% Off Challenge | 15% off | 2026-12-21 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) |
 | 2026-12-19 | FundedNext: Christmas Miracle 1: 15% Off All Plans | 15% off | 2026-12-20 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/) |
 | 2026-12-05 | FundedNext: Stellar Instant Plans at a Flat 40% Off | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/) |
 | 2026-12-05 | FundedNext: Stellar Challenge Accounts at Up to 41% Off | 41% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-challenge-up-to-41-off-december/) |
