@@ -1,15 +1,15 @@
 # FundedNext Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundedNext discount code is PFDC — 15% OFF, which can be applied on the checkout page anytime. The newest is "200% Passing Reward Christmas CFD".
+As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, which can be applied on the checkout page anytime. The newest is "Christmas CFD Challenges 20% Off".
 
 > Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
 >
 > — FundedNext, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundednext.com)
 
 - Code: PFDC
-- Discount: 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-22
+- Last deal published: 2026-12-23
 - Trustpilot: [4.5/5 (87001 reviews)](https://www.trustpilot.com/review/fundednext.com)
 - GitHub repository: [FundedNext Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundednext-deals)
 - Activate: [Activate FundedNext Discount Code](https://propfirmdiscount.com/go/fundednext)
@@ -17,21 +17,21 @@ As of December 2026, the verified FundedNext discount code is PFDC — 15% OFF, 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundedNext API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundedNext deal: 200% Passing Reward Christmas CFD
+## Latest FundedNext deal: Christmas CFD Challenges 20% Off
 
-- Published: 2026-12-22
-- Offer ends: 2026-12-23
-- Offer: 200% reward off
+- Published: 2026-12-23
+- Offer ends: 2026-12-24
+- Offer: 20% off
 - Event: Christmas
-- Scope: All Cfd Challenges, Excluding Stellar Instant And Resets
+- Scope: Cfd Challenges
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/)
+- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/)
 
 ## FundedNext Discount Code & Deals History FAQ
 
 **What is the FundedNext discount code?**
 
-PFDC. It is verified by PropFirmDiscount.com and takes 15% off FundedNext challenges and accounts.
+PFDC. It is verified by PropFirmDiscount.com and takes 20% off FundedNext challenges and accounts.
 
 **Does the FundedNext discount code expire?**
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundedNext deal?**
 
-**200% Passing Reward Christmas CFD** — published 2026-12-22. Offer ends: 2026-12-23. The offer is 200% reward off.
+**Christmas CFD Challenges 20% Off** — published 2026-12-23. Offer ends: 2026-12-24. The offer is 20% off.
 
 ---
 
 ## FundedNext Deals History
 
-Total deals tracked: **42**
+Total deals tracked: **43**
 
-### 2026 (30 deals)
+### 2026 (31 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-23 | FundedNext: Christmas CFD Challenges 20% Off | 20% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/) |
 | 2026-12-22 | FundedNext: 200% Passing Reward Christmas CFD | 200% reward off | 2026-12-23 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) |
 | 2026-12-21 | FundedNext: Miracle 3 Stellar Buy 1 Get 1 | Buy 1 Get 1 | 2026-12-22 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) |
 | 2026-12-19 | FundedNext: Christmas Miracle 2: 15% Off Challenge | 15% off | 2026-12-21 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) |
