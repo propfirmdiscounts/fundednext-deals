@@ -21,7 +21,7 @@ As of December 2026, the verified FundedNext discount code is PFDC — 15% OFF, 
 
 - Published: 2026-12-22
 - Offer ends: 2026-12-23
-- Offer: 200% off
+- Offer: 200% reward off
 - Event: Christmas
 - Scope: All Cfd Challenges, Excluding Stellar Instant And Resets
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundedNext deal?**
 
-**200% Passing Reward Christmas CFD** — published 2026-12-22. Offer ends: 2026-12-23. The offer is 200% off.
+**200% Passing Reward Christmas CFD** — published 2026-12-22. Offer ends: 2026-12-23. The offer is 200% reward off.
 
 ---
 
@@ -51,8 +51,8 @@ Total deals tracked: **42**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-22 | FundedNext: 200% Passing Reward Christmas CFD | 200% off | 2026-12-23 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) |
-| 2026-12-21 | FundedNext: Miracle 3 Stellar Buy 1 Get 1 | Buy 1 Get 1 | 2026-12-22 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) |
+| 2026-12-22 | FundedNext: 200% Passing Reward Christmas CFD | 200% reward off | 2026-12-23 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) |
+| 2026-12-21 | FundedNext: Miracle 3 Stellar Buy 1 Get 1 | Buy 1 Get 1 | 2026-12-22 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) |
 | 2026-12-19 | FundedNext: Christmas Miracle 2: 15% Off Challenge | 15% off | 2026-12-21 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) |
 | 2026-12-19 | FundedNext: Christmas Miracle 1: 15% Off All Plans | 15% off | 2026-12-20 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/) |
 | 2026-12-05 | FundedNext: Stellar Instant Plans at a Flat 40% Off | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-stellar-instant-40-off/) |
