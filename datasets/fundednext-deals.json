@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14192,
+    "title": "Miracle 6, 20% Off New Customers",
+    "offer_type": "coupon",
+    "discount_value": "20%",
+    "scope": [
+      "All Plans Including Us, Maximum Allocation Applies, Us Prices May Vary"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-25",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/",
+    "prop_firm": "FundedNext",
+    "prop_firm_slug": "fundednext",
+    "standing_code": "PFDC",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/fundednext",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext/"
+  },
+  {
     "deal_id": 14141,
     "title": "Christmas CFD Challenges 20% Off",
     "offer_type": "coupon",

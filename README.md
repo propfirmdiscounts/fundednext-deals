@@ -1,6 +1,6 @@
 # FundedNext Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, which can be applied on the checkout page anytime. The newest is "Christmas CFD Challenges 20% Off".
+As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, which can be applied on the checkout page anytime. The newest is "Miracle 6, 20% Off New Customers".
 
 > Model choice is the organising idea of this FundedNext profile: company information, contact details and trader reviews, followed by regular challenge fees by market, account type and size. Stellar 1-Step, 2-Step, Lite and Instant routes plus Unbound serve Forex/CFD traders, while Flex, Rapid Pro, Rapid Daily and Futures Direct cover futures, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate FundedNext deals page.
 >
@@ -9,23 +9,23 @@ As of December 2026, the verified FundedNext discount code is PFDC — 20% OFF, 
 - Code: PFDC
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-23
-- Trustpilot: [4.5/5 (87001 reviews)](https://www.trustpilot.com/review/fundednext.com)
+- Last deal published: 2026-12-24
+- Trustpilot: [4.5/5 (87306 reviews)](https://www.trustpilot.com/review/fundednext.com)
 - GitHub repository: [FundedNext Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundednext-deals)
 - Activate: [Activate FundedNext Discount Code](https://propfirmdiscount.com/go/fundednext)
 - Firm page: [FundedNext Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/fundednext/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FundedNext API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FundedNext deal: Christmas CFD Challenges 20% Off
+## Latest FundedNext deal: Miracle 6, 20% Off New Customers
 
-- Published: 2026-12-23
-- Offer ends: 2026-12-24
+- Published: 2026-12-24
+- Offer ends: 2026-12-25
 - Offer: 20% off
 - Event: Christmas
-- Scope: Cfd Challenges
+- Scope: All Plans Including Us, Maximum Allocation Applies, Us Prices May Vary
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/)
+- Deal page: [FundedNext Deal Page](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/)
 
 ## FundedNext Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FundedNext deal?**
 
-**Christmas CFD Challenges 20% Off** — published 2026-12-23. Offer ends: 2026-12-24. The offer is 20% off.
+**Miracle 6, 20% Off New Customers** — published 2026-12-24. Offer ends: 2026-12-25. The offer is 20% off.
 
 ---
 
 ## FundedNext Deals History
 
-Total deals tracked: **43**
+Total deals tracked: **44**
 
-### 2026 (31 deals)
+### 2026 (32 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-24 | FundedNext: Miracle 6, 20% Off New Customers | 20% off | 2026-12-25 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/) |
 | 2026-12-23 | FundedNext: Christmas CFD Challenges 20% Off | 20% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/) |
 | 2026-12-21 | FundedNext: 200% Passing Reward Christmas CFD | 200% reward off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) |
 | 2026-12-21 | FundedNext: Miracle 3 Stellar Buy 1 Get 1 | Buy 1 Get 1 | 2026-12-22 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) |
