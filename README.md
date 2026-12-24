@@ -52,7 +52,7 @@ Total deals tracked: **43**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-23 | FundedNext: Christmas CFD Challenges 20% Off | 20% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-20-off-cfd-challenges/) |
-| 2026-12-21 | FundedNext: 200% Passing Reward Christmas CFD | 200% reward off | 2026-12-23 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) |
+| 2026-12-21 | FundedNext: 200% Passing Reward Christmas CFD | 200% reward off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) |
 | 2026-12-21 | FundedNext: Miracle 3 Stellar Buy 1 Get 1 | Buy 1 Get 1 | 2026-12-22 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/) |
 | 2026-12-19 | FundedNext: Christmas Miracle 2: 15% Off Challenge | 15% off | 2026-12-21 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) |
 | 2026-12-19 | FundedNext: Christmas Miracle 1: 15% Off All Plans | 15% off | 2026-12-20 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/) |
